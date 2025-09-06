@@ -1,0 +1,16 @@
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hero illustration">
+  <rect width="900" height="600" fill="none"/>
+  <g opacity="0.9">
+    <circle cx="140" cy="120" r="6" fill="#2ee6a6"/>
+    <circle cx="260" cy="200" r="6" fill="#7c5cff"/>
+    <circle cx="520" cy="140" r="6" fill="#2ee6a6"/>
+    <circle cx="720" cy="220" r="6" fill="#7c5cff"/>
+    <circle cx="440" cy="320" r="6" fill="#2ee6a6"/>
+    <circle cx="320" cy="420" r="6" fill="#7c5cff"/>
+    <circle cx="640" cy="420" r="6" fill="#2ee6a6"/>
+    <path d="M140 120 C 200 120, 220 180, 260 200 S 420 160, 520 140 S 640 180, 720 220 S 600 360, 440 320 S 380 380, 320 420 S 520 460, 640 420"
+          stroke="#7c5cff" stroke-width="2" opacity="0.35"/>
+    <path d="M140 120 L260 200 L520 140 L720 220 L640 420 L440 320 L320 420"
+          stroke="#2ee6a6" stroke-width="2" opacity="0.5"/>
+  </g>
+</svg>

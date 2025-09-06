@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AssetMerkle • Blockchain & Web3 Society</title>
+  <meta name="description" content="AssetMerkle is a college society for Blockchain & Web3: learn, build, and grow with workshops, hackathons, and research." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="AssetMerkle home">
+        <img src="assets/img/logo.svg" alt="" class="brand-logo" />
+        <span class="brand-text">AssetMerkle</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="burger"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#initiatives">Initiatives</a>
+        <a href="#events">Events</a>
+        <a href="#facts">Daily Fact</a>
+        <a href="#join" class="btn btn-primary">Join Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>
+          Learn • Build • <span class="accent">Decentralize</span>
+        </h1>
+        <p class="lead">
+          AssetMerkle is the student community for Blockchain & Web3.
+          We host workshops, hackathons, research circles, and builder cohorts —
+          from zero to mainnet.
+        </p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">Become a Member</a>
+          <a href="#events" class="btn btn-ghost">Upcoming Events</a>
+        </div>
+        <!-- Daily Fact (hero-side on desktop, collapses under on mobile) -->
+        <div id="daily-fact-card" class="fact-card" aria-live="polite">
+          <div class="fact-head">
+            <span class="dot"></span>
+            Daily Blockchain Fact
+          </div>
+          <p id="daily-fact">Loading…</p>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="assets/img/hero-illustration.svg" alt="Abstract blockchain nodes connected in a decentralized network" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div class="card">
+        <h2>What is AssetMerkle?</h2>
+        <p>
+          We’re a college-run society passionate about blockchain fundamentals,
+          cryptography, DeFi, NFTs, DAOs, privacy, and Layer-2 scaling. Whether you’re a beginner or a seasoned dev, you’ll find your tribe here.
+        </p>
+        <ul class="checklist">
+          <li>Beginner-friendly bootcamps</li>
+          <li>Hands-on builder sprints</li>
+          <li>Research & paper reading sessions</li>
+          <li>Career & grant guidance</li>
+        </ul>
+      </div>
+      <div class="card glass">
+        <h2>Why “AssetMerkle”?</h2>
+        <p>
+          A Merkle tree secures large data sets by hashing and aggregating. We help students
+          <em>aggregate knowledge</em> into real-world skills — verifiable, composable, and tamper-resistant.
+        </p>
+        <div class="merkle-note">
+          <small>Proof-of-Participation • Open-source spirit • Community-first</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Initiatives ===== -->
+  <section id="initiatives" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Our Initiatives</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Workshops</h3>
+          <p>Crash courses on wallets, smart contracts (Solidity/Rust), and security audits.</p>
+          <div class="tags">
+            <span>Solidity</span><span>Foundry</span><span>EVM</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Hack Nights</h3>
+          <p>Build dApps in teams, ship MVPs, and demo to mentors & alumni.</p>
+          <div class="tags">
+            <span>dApps</span><span>DeFi</span><span>DAO</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Research Circle</h3>
+          <p>Deep dives into consensus, ZK proofs, MEV, and cross-chain protocols.</p>
+          <div class="tags">
+            <span>ZKP</span><span>Consensus</span><span>MEV</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Career Tracks</h3>
+          <p>Resume reviews, grant paths, contributor programs & interview prep.</p>
+          <div class="tags">
+            <span>Open Source</span><span>Grants</span><span>Internships</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Events (sample placeholders) ===== -->
+  <section id="events" class="section">
+    <div class="container">
+      <h2 class="section-title">Upcoming Events</h2>
+      <div class="event-list">
+        <div class="event card">
+          <div>
+            <h3>Intro to Smart Contracts (Solidity)</h3>
+            <p class="muted">Beginner-friendly • Hands-on</p>
+          </div>
+          <div class="event-meta">
+            <span>Fri • 5 PM • Lab 204</span>
+            <a href="#join" class="btn btn-small btn-primary">Register</a>
+          </div>
+        </div>
+
+        <div class="event card">
+          <div>
+            <h3>Zero-Knowledge Night</h3>
+            <p class="muted">Proving systems, circuits, and practice</p>
+          </div>
+          <div class="event-meta">
+            <span>Sat • 7 PM • Dev Lounge</span>
+            <a href="#join" class="btn btn-small btn-primary">Register</a>
+          </div>
+        </div>
+
+        <div class="event card">
+          <div>
+            <h3>DeFi 101: Risk & Yield</h3>
+            <p class="muted">AMMs, liquidity, and protocols</p>
+          </div>
+          <div class="event-meta">
+            <span>Next Wed • 6 PM • Online</span>
+            <a href="#join" class="btn btn-small btn-primary">Register</a>
+          </div>
+        </div>
+      </div>
+      <p class="muted mt-12">Want your session listed? Email us after joining!</p>
+    </div>
+  </section>
+
+  <!-- ===== Daily Facts (dedicated section too) ===== -->
+  <section id="facts" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Daily Blockchain Fact</h2>
+      <div class="card fact-wide">
+        <p id="daily-fact-secondary">Loading…</p>
+      </div>
+      <div class="tip muted">
+        Refreshing won’t change it today — the fact rotates every calendar day.
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Join ===== -->
+  <section id="join" class="section">
+    <div class="container join-grid">
+      <div class="card">
+        <h2>Join AssetMerkle</h2>
+        <p>
+          Get access to our Discord, workshop slides, code repos, and mentor network.
+        </p>
+        <form class="join-form" onsubmit="return false" aria-label="Join AssetMerkle form">
+          <label>
+            <span>Name</span>
+            <input type="text" id="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" id="email" placeholder="you@college.edu" required />
+          </label>
+          <label>
+            <span>Interest</span>
+            <select id="track" required>
+              <option value="">Choose your track</option>
+              <option>Beginner Bootcamp</option>
+              <option>Smart Contract Dev</option>
+              <option>Research (ZK/Consensus)</option>
+              <option>DeFi & Protocols</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" id="join-submit">Request Invite</button>
+          <p id="join-status" class="muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="card glass">
+        <h3>What you get</h3>
+        <ul class="checklist">
+          <li>Exclusive Discord community</li>
+          <li>Slides & recordings (when allowed)</li>
+          <li>Alumni mentorship & mock interviews</li>
+          <li>Project showcases & campus grants</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand--footer" href="#">
+          <img src="assets/img/logo.svg" alt="" class="brand-logo" />
+          <span class="brand-text">AssetMerkle</span>
+        </a>
+        <p class="muted small">© <span id="year"></span> AssetMerkle • Made by students, for students.</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Discord">Discord</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
